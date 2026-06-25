@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hi I am JARVIS"/>
+    <link rel="stylesheet" href="/style.css"/>
+    <title>J A R V I S</title>
+    </head>
+    <body>
+
+  <audio src="c:\Users\mdakr\Downloads\Jarvis (1).mp3" id="j_intro"></audio>
+  <audio src="wake-up-the-robot-84894.mp3" id="turn_on"></audio>
+    
+   <div class="machine hide_on-small">
+
+    <div class="clock cont">
+    <img src="https://cdn1.iconfinder.com/data/icons/ios-web-user-interface-vol-4-1/50/152-512.png" class="icon"" class="icon"/>
+    <p id = "time"></p>
+    </div>
+   <div class = "internet cont">
+   <img src = "https://creazilla-store.fra1.digitaloceanspaces.com/icons/7916049/internet-icon-md.png"class="icon">
+    <p id="internet"></p>
+    </div>
+
+    <div class=" battery cont"> 
+    <img src = "https://w0.peakpx.com/wallpaper/249/149/HD-wallpaper-neon-battery-charging-battery-charge-charging-neon.jpg" class="icon" width="30px" height="30px"/>
+    <p id="battery"></p>
+</div>
+
+     <div class="temp">
+     <p id="location"></p>
+      <p id="country"></p>
+      <p id="weatherT"></p>
+    <p id="weatherD"></p>
+      <img src="" id="weatherIcon" />
+        <p id="oTemp"></p>
+        <p id="feelLikeTemp"></p>
+        <p id="minT"></p>
+        <p id="maxT"></p>
+      </div>
+      <img src="https://media.giphy.com/media/PL6BvEHREpITC/giphy.gif" id="heart" width="100px" height="100px">
+     <img src="https://wallpapercave.com/wp/wp2757832.gif" id="iron_man"width= "100px" height = "100px"> 
+
+     </div>
+
+     <button id="start_jarvis_btn" class="hide_on_small">
+        <img src="https://i.gifer.com/origin/43/434771e3bf841e79abb2d4da70d6b1e2.gif" alt="start jarvis" width="150px" height="150px"/>
+        <p>Start Recognition</p>
+       </button>
+
+       <button id="stop_jarvis_btn" class="hide_on_small">
+        <img src="https://i.gifer.com/origin/43/434771e3bf841e79abb2d4da70d6b1e2.gif" alt="start jarvis" width="250px"height="250px" />
+        <p>Stop Recognition</p>
+      </button>
+
+      <div class="small_jarvis hide_on_small">
+        <button id="small_jarvis"> <img src="https://wallpapercave.com/wp/wp2757832.gif" id="iron_man"width= "100px" height = "100px">
+        </button>
+          </div>
+
+
+    <div class="jarvis_setup in_middle hide_on_small">
+    <label for="">Your Name</label>
+    <input type="text">
+    <br/>
+    <label for="">Your Address</label>
+    <input type="text">
+    <br/>  
+    <label for="">Your Location</label>
+    <input type="text">
+    <br/>    
+    <label for="">Your Mail</label> 
+    <input type="text">
+    <br/> 
+    <label for="">Linkedin Profile</label> 
+    <input type="text">
+    <br/>
+     
+    <label for="">Your Account</label> 
+    <input type="text">
+    <br/>
+
+    <button id="sub_btn">Submit</button>
+    <br>   
+ </div>
+
+<!----<div class = "message"></div>-->
+ <div class="commands in_middle hide_on_small"></div>
+
+
+ <div class="new_jarvis_window">
+   <img src="https://media.giphy.com/media/PL6BvEHREpITC/giphy.gif"  height="230px" id="jarvis_start"/></div>
+
+
+
+    <button id="start" style="display:none;">vr start</button>
+    <button id="stop"style="display:none;"></button>vr stop</button>
+    <button id="speak"style="display:none;"></button>speak out</button>
+
+
+
+<script src="./app.js"></script>
+</body>
+</html>
